@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Super</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span class="logo-text">super</span>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="#" class="nav-link">Templates</a>
+                    <a href="#" class="nav-link">Showcase</a>
+                    <a href="features.html" class="nav-link">Features</a>
+                    <a href="pricing.html" class="nav-link">Pricing</a>
+                    <a href="#" class="nav-link">Guides</a>
+                    <a href="#" class="nav-link">Blog</a>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <a href="#" class="sign-in-btn">Sign in</a>
+                    <a href="#" class="get-started-btn">Get started free</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <section class="pricing-hero">
+            <div class="container">
+                <div class="pricing-hero-content">
+                    <h1 class="pricing-title">Simple pricing, Super features</h1>
+                    
+                    <!-- Billing Toggle -->
+                    <div class="billing-toggle">
+                        <button class="toggle-btn active" data-billing="monthly">Monthly billing</button>
+                        <button class="toggle-btn" data-billing="yearly">Yearly billing</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="pricing-plans">
+            <div class="container">
+                <div class="pricing-grid">
+                    <!-- Free Plan -->
+                    <div class="pricing-card free-plan">
+                        <h3 class="plan-title">Free site</h3>
+                        <div class="price">
+                            <span class="amount">$0</span>
+                            <span class="period">/month per site</span>
+                        </div>
+                        <div class="plan-button">
+                            <a href="#" class="btn-outline">Start for free →</a>
+                        </div>
+                        <div class="made-with-super">
+                            <div class="super-logo">⚡</div>
+                            <span>Made with Super</span>
+                        </div>
+                        <div class="plan-features">
+                            <h4>Free, forever!</h4>
+                            <ul>
+                                <li>Free hosting on super.site</li>
+                                <li>Customize with themes</li>
+                                <li>Customer support</li>
+                                <li>Works with any Notion page</li>
+                                <li>High performance pages</li>
+                                <li>Has 'Made with Super' badge</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Personal Plan -->
+                    <div class="pricing-card personal-plan featured">
+                        <div class="popular-badge">MOST POPULAR</div>
+                        <h3 class="plan-title">Personal site</h3>
+                        <div class="price">
+                            <span class="amount monthly-price">$16</span>
+                            <span class="amount yearly-price" style="display: none;">$12</span>
+                            <span class="period monthly-period">/month per site</span>
+                            <span class="period yearly-period" style="display: none;">/month per site</span>
+                            <div class="yearly-savings" style="display: none;">Save $48/year</div>
+                        </div>
+                        <div class="plan-button">
+                            <a href="#" class="btn-primary">Start for free →</a>
+                        </div>
+                        <div class="plan-features">
+                            <h4>Everything on free, plus:</h4>
+                            <ul>
+                                <li>Connect your own domain</li>
+                                <li>Custom code</li>
+                                <li>Password protected pages</li>
+                                <li>Custom fonts</li>
+                                <li>RSS and ATOM feeds</li>
+                                <li>Remove 'Made with Super' badge</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Pro Plan -->
+                    <div class="pricing-card pro-plan">
+                        <h3 class="plan-title">Pro site</h3>
+                        <div class="price">
+                            <span class="amount monthly-price">$28</span>
+                            <span class="amount yearly-price" style="display: none;">$22</span>
+                            <span class="period monthly-period">/month per site</span>
+                            <span class="period yearly-period" style="display: none;">/month per site</span>
+                            <div class="yearly-savings" style="display: none;">Save $72/year</div>
+                        </div>
+                        <div class="plan-button">
+                            <a href="#" class="btn-outline">Start for free →</a>
+                        </div>
+                        <div class="plan-features">
+                            <h4>Everything on personal, plus:</h4>
+                            <ul>
+                                <li>Manual publishing controls</li>
+                                <li>Advanced search</li>
+                                <li>File uploads</li>
+                                <li>Redirect and hide pages</li>
+                                <li>Multi-language site</li>
+                                <li>Priority support</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Enterprise Plan -->
+                    <div class="pricing-card enterprise-plan">
+                        <h3 class="plan-title">Enterprise</h3>
+                        <div class="price">
+                            <span class="amount">Custom</span>
+                        </div>
+                        <div class="plan-button">
+                            <a href="#" class="btn-outline">Contact founders →</a>
+                        </div>
+                        <div class="plan-features">
+                            <ul>
+                                <li>Sub-path hosting (ie. /docs, /blog)</li>
+                                <li>Notion workspace optimization</li>
+                                <li>Custom solutions</li>
+                                <li>Single sign on</li>
+                                <li>Custom site design</li>
+                                <li>Slack channel</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="testimonials-section">
+            <div class="container">
+                <h2 class="testimonials-title">Join over 30,000 creators using Super</h2>
+                <p class="testimonials-subtitle">Our mission is to create the best web hosting platform you've ever used. We love building beautiful and useful software fueled by feedback from our customers. Here's what some of them have to say.</p>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Super makes spinning up a new website SUPER easy. It basically converts Notion into a fast and customizable website."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">M</div>
+                            <div class="author-info">
+                                <h4>Michael</h4>
+                                <p>@themichaeldeng</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Super feels easier to manage compared to other website builders — and I've tried them all."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">C</div>
+                            <div class="author-info">
+                                <h4>Coley</h4>
+                                <p>@coleylogan</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Since I work mostly in and around Notion, it's a pleasure to use Super to enhance the native features of Notion, and to be able to create simple, quick to edit and easy to maintain websites!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">C</div>
+                            <div class="author-info">
+                                <h4>Camille</h4>
+                                <p>@CBlanchod</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Before Super, I struggled to even conceive the idea of creating a website. Since then, I've generated leads for all sorts of offers and have created $10,000 in sales in my first month."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">E</div>
+                            <div class="author-info">
+                                <h4>Ernesto</h4>
+                                <p>@emandowsky</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Super makes it dead simple to create beautiful websites with Notion powering your content. Simply update your Notion doc, and the changes appear live on your site like magic."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">M</div>
+                            <div class="author-info">
+                                <h4>Matt</h4>
+                                <p>@mattdowney</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"I love that Super runs on top of Notion, where the rest of my life is. Making quick edits is a breeze and I can even do it using the Notion app on my phone."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">W</div>
+                            <div class="author-info">
+                                <h4>Will</h4>
+                                <p>@notiondad</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Super is one of the fastest ways to create a website. Being built on top of Notion reduces friction and allows you to update the content on your website effortlessly."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">B</div>
+                            <div class="author-info">
+                                <h4>Ben</h4>
+                                <p>@mrbenjaminhoppe</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"With Super, I can spin up quick, beautiful, effective websites in minutes! Bloody brilliant. I can make changes in seconds and it will be live on my site without me having to touch a thing."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">J</div>
+                            <div class="author-info">
+                                <h4>James</h4>
+                                <p>@jmckinven</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"With Super, editing content is a breeze because it's all in Notion, and you never have to worry about uptime, security, scaling... In other words, Super is a game-changer!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">Y</div>
+                            <div class="author-info">
+                                <h4>Yusuf</h4>
+                                <p>@yusufgiftworks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="pricing-faq">
+            <div class="container">
+                <h2 class="faq-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Can I change plans at any time?</h3>
+                        <p>Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you offer refunds?</h3>
+                        <p>We offer a 14-day money-back guarantee on all paid plans.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What payment methods do you accept?</h3>
+                        <p>We accept all major credit cards, PayPal, and bank transfers for annual plans.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is there a setup fee?</h3>
+                        <p>No, there are no setup fees. You only pay for your chosen plan.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can I cancel anytime?</h3>
+                        <p>Yes, you can cancel your subscription at any time. No long-term contracts required.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you offer student discounts?</h3>
+                        <p>Yes! Students get 50% off all paid plans. Contact support with your student ID.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="comparison-section">
+            <div class="container">
+                <h2 class="comparison-title">Compare plans</h2>
+                
+                <div class="comparison-table">
+                    <div class="table-header">
+                        <div class="feature-column">Feature</div>
+                        <div class="plan-column">Free</div>
+                        <div class="plan-column">Personal<br><span class="plan-price">$16/m</span></div>
+                        <div class="plan-column">Pro<br><span class="plan-price">$28/m</span></div>
+                        <div class="plan-column">Enterprise<br><span class="plan-price">Custom</span></div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Free hosting on 'super.site' domain</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Works with any Notion page</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Themes and design options</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">High performance pages</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Customer support</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Remove Super branding</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Connect custom domain</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Custom code</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Custom fonts</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Password protect pages</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Notion DB to RSS/ATOM feeds</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Automatic free SSL</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Optimized SEO</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Manual Publishing</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">Advanced search</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="feature-name">File uploads</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value not-included">•</div>
+                        <div class="feature-value included">✓</div>
+                        <div class="feature-value included">✓</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="pricing-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to get started?</h2>
+                    <p>Join thousands of creators who are already using Super to build amazing websites.</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn-primary">Start for free</a>
+                        <a href="#" class="btn-secondary">View demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">⚡</div>
+                        <span class="logo-text">super</span>
+                    </div>
+                    <p class="footer-description">Create beautiful websites from your Notion pages</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">Showcase</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Super. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <div class="chat-icon">💬</div>
+    </div>
+    
+    <script src="./js/script.js"></script>
+</body>
+</html>
