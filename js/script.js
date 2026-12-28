@@ -869,12 +869,16 @@ function addMessage(text, sender) {
     messageDiv.className = `chat-message ${sender}-message`;
     
     const avatar = sender === 'user' ? '👤' : '🤖';
-    messageDiv.innerHTML = `
-        <div class="message-avatar">${avatar}</div>
-        <div class="message-content">
-            <p>${text}</p>
-        </div>
-    `;
+    const avatarNode = document.createElement('div');
+    avatarNode.className = 'message-avatar';
+    avatarNode.textContent = avatar;
+    const content = document.createElement('div');
+    content.className = 'message-content';
+    const paragraph = document.createElement('p');
+    paragraph.textContent = text;
+    content.appendChild(paragraph);
+    messageDiv.appendChild(avatarNode);
+    messageDiv.appendChild(content);
     
     chatMessages.appendChild(messageDiv);
     chatMessages.scrollTop = chatMessages.scrollHeight;
